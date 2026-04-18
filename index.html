@@ -201,11 +201,51 @@
             <div id="criteriaContainer" class="grid grid-cols-1 lg:grid-cols-2 gap-10"></div>
 
             <section class="bg-white border border-slate-200 rounded-[3rem] p-10 shadow-xl shadow-slate-200/20">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8 border-b border-slate-100 pb-5">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-volley-primary/10 flex items-center justify-center text-volley-primary shadow-inner"><i class="fa-solid fa-comment-dots text-2xl"></i></div>
+                        <h2 class="text-2xl font-black text-volley-accent uppercase tracking-tighter">Kategori Bazlı Yorumlar</h2>
+                    </div>
+                    <button type="button" id="smartCommentBtn" onclick="generateSmartComment()" class="bg-indigo-50 border border-indigo-100 text-indigo-600 hover:bg-indigo-600 hover:text-white px-5 py-3 rounded-2xl text-[10px] font-black uppercase tracking-widest flex items-center gap-2 transition-all shadow-sm">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Puanları Yorumla
+                    </button>
+                </div>
+                
+                <div class="space-y-6">
+                    <div>
+                        <label class="block text-[11px] font-black text-blue-500 uppercase mb-2 tracking-widest">Oyun Zekası & Taktik</label>
+                        <textarea name="yorum_taktik" id="yorum_taktik" rows="2" required class="w-full bg-slate-50 border-2 border-slate-100 rounded-[1.5rem] px-6 py-4 text-slate-700 placeholder-slate-300 focus:outline-none focus:border-blue-500 font-medium text-sm transition-all" placeholder="Bu alan için görüşlerinizi yazın veya 'Puanları Yorumla' butonunu kullanın..."></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black text-amber-500 uppercase mb-2 tracking-widest">Profesyonel Alışkanlıklar</label>
+                        <textarea name="yorum_pro" id="yorum_pro" rows="2" required class="w-full bg-slate-50 border-2 border-slate-100 rounded-[1.5rem] px-6 py-4 text-slate-700 placeholder-slate-300 focus:outline-none focus:border-amber-500 font-medium text-sm transition-all" placeholder="Bu alan için görüşlerinizi yazın veya 'Puanları Yorumla' butonunu kullanın..."></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black text-orange-500 uppercase mb-2 tracking-widest">Temel Teknik Beceriler</label>
+                        <textarea name="yorum_teknik" id="yorum_teknik" rows="2" required class="w-full bg-slate-50 border-2 border-slate-100 rounded-[1.5rem] px-6 py-4 text-slate-700 placeholder-slate-300 focus:outline-none focus:border-orange-500 font-medium text-sm transition-all" placeholder="Bu alan için görüşlerinizi yazın veya 'Puanları Yorumla' butonunu kullanın..."></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black text-emerald-500 uppercase mb-2 tracking-widest">Fiziksel & Atletik Yapı</label>
+                        <textarea name="yorum_atletik" id="yorum_atletik" rows="2" required class="w-full bg-slate-50 border-2 border-slate-100 rounded-[1.5rem] px-6 py-4 text-slate-700 placeholder-slate-300 focus:outline-none focus:border-emerald-500 font-medium text-sm transition-all" placeholder="Bu alan için görüşlerinizi yazın veya 'Puanları Yorumla' butonunu kullanın..."></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black text-purple-500 uppercase mb-2 tracking-widest">Takım Ruhu & Liderlik</label>
+                        <textarea name="yorum_liderlik" id="yorum_liderlik" rows="2" required class="w-full bg-slate-50 border-2 border-slate-100 rounded-[1.5rem] px-6 py-4 text-slate-700 placeholder-slate-300 focus:outline-none focus:border-purple-500 font-medium text-sm transition-all" placeholder="Bu alan için görüşlerinizi yazın veya 'Puanları Yorumla' butonunu kullanın..."></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black text-rose-500 uppercase mb-2 tracking-widest">Teknik Detay & Form</label>
+                        <textarea name="yorum_form" id="yorum_form" rows="2" required class="w-full bg-slate-50 border-2 border-slate-100 rounded-[1.5rem] px-6 py-4 text-slate-700 placeholder-slate-300 focus:outline-none focus:border-rose-500 font-medium text-sm transition-all" placeholder="Bu alan için görüşlerinizi yazın veya 'Puanları Yorumla' butonunu kullanın..."></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- GENEL DEĞERLENDİRME (ÖZET) -->
+            <section class="bg-white border border-slate-200 rounded-[3rem] p-10 shadow-xl shadow-slate-200/20">
                 <div class="flex items-center gap-4 mb-8 border-b border-slate-100 pb-5">
                     <div class="w-12 h-12 rounded-2xl bg-volley-primary/10 flex items-center justify-center text-volley-primary shadow-inner"><i class="fa-solid fa-comment-dots text-2xl"></i></div>
-                    <h2 class="text-2xl font-black text-volley-accent uppercase tracking-tighter">Genel Değerlendirme</h2>
+                    <h2 class="text-2xl font-black text-volley-accent uppercase tracking-tighter">Genel Değerlendirme (Özet)</h2>
                 </div>
-                <textarea name="Gorus" id="coachNote" rows="5" required class="w-full bg-slate-50 border-2 border-slate-100 rounded-[2.5rem] px-8 py-7 text-slate-700 placeholder-slate-300 focus:outline-none focus:border-volley-primary font-bold shadow-sm" placeholder="Gelişim süreci hakkındaki notları buraya ekleyin..."></textarea>
+                <textarea name="Gorus" id="coachNote" rows="3" required class="w-full bg-slate-50 border-2 border-slate-100 rounded-[2.5rem] px-8 py-7 text-slate-700 placeholder-slate-300 focus:outline-none focus:border-volley-primary font-bold shadow-sm" placeholder="Sporcunun genel durumu hakkında özetleyici bir not ekleyin... 'Puanları Yorumla' butonu bu alanı da otomatik dolduracaktır."></textarea>
             </section>
 
             <div class="flex justify-center pt-6 pb-20">
@@ -253,7 +293,6 @@
             </div>
             
             <div class="p-6 sm:p-10 overflow-y-auto space-y-6 bg-white flex-grow custom-scrollbar">
-                <!-- Üstün -->
                 <div class="flex flex-col md:flex-row gap-6 sm:gap-8 p-6 sm:p-8 rounded-[2rem] border-2 border-emerald-100 bg-emerald-50/20 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
                     <div class="absolute -right-4 -top-4 text-emerald-500/10 text-9xl"><i class="fa-solid fa-medal"></i></div>
                     <div class="md:w-1/3 flex flex-col justify-center border-b md:border-b-0 md:border-r border-slate-200 pb-5 md:pb-0 md:pr-8 text-center md:text-left relative z-10">
@@ -268,7 +307,6 @@
                     </div>
                 </div>
 
-                <!-- Başarılı -->
                 <div class="flex flex-col md:flex-row gap-6 sm:gap-8 p-6 sm:p-8 rounded-[2rem] border-2 border-blue-100 bg-blue-50/20 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
                     <div class="absolute -right-4 -top-4 text-blue-500/10 text-9xl"><i class="fa-solid fa-thumbs-up"></i></div>
                     <div class="md:w-1/3 flex flex-col justify-center border-b md:border-b-0 md:border-r border-slate-200 pb-5 md:pb-0 md:pr-8 text-center md:text-left relative z-10">
@@ -283,7 +321,6 @@
                     </div>
                 </div>
 
-                <!-- Orta -->
                 <div class="flex flex-col md:flex-row gap-6 sm:gap-8 p-6 sm:p-8 rounded-[2rem] border-2 border-amber-100 bg-amber-50/20 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
                     <div class="absolute -right-4 -top-4 text-amber-500/10 text-9xl"><i class="fa-solid fa-arrows-spin"></i></div>
                     <div class="md:w-1/3 flex flex-col justify-center border-b md:border-b-0 md:border-r border-slate-200 pb-5 md:pb-0 md:pr-8 text-center md:text-left relative z-10">
@@ -298,7 +335,6 @@
                     </div>
                 </div>
 
-                <!-- Gelişime Açık -->
                 <div class="flex flex-col md:flex-row gap-6 sm:gap-8 p-6 sm:p-8 rounded-[2rem] border-2 border-rose-100 bg-rose-50/20 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
                     <div class="absolute -right-4 -top-4 text-rose-500/10 text-9xl"><i class="fa-solid fa-seedling"></i></div>
                     <div class="md:w-1/3 flex flex-col justify-center border-b md:border-b-0 md:border-r border-slate-200 pb-5 md:pb-0 md:pr-8 text-center md:text-left relative z-10">
@@ -317,7 +353,7 @@
     </div>
 
     <!-- PDF PREVIEW -->
-    <div id="previewModal" class="fixed inset-0 z-50 hidden bg-slate-900/90 backdrop-blur-md flex flex-col opacity-0 transition-opacity duration-300">
+    <div id="previewModal" class="fixed inset-0 z-[80] hidden bg-slate-900/90 backdrop-blur-md flex flex-col opacity-0 transition-opacity duration-300">
         <div class="w-full bg-white p-5 flex justify-between items-center shadow-xl">
             <h3 class="text-[11px] font-black text-volley-accent uppercase tracking-widest ml-8">KARNE ÖNİZLEME</h3>
             <div class="flex gap-4">
@@ -334,7 +370,7 @@
     </div>
 
     <!-- BAŞARI MESAJI -->
-    <div id="successModal" class="fixed inset-0 z-[60] hidden bg-slate-100/95 flex items-center justify-center opacity-0 transition-opacity duration-300">
+    <div id="successModal" class="fixed inset-0 z-[90] hidden bg-slate-100/95 flex items-center justify-center opacity-0 transition-opacity duration-300">
         <div class="bg-white border border-slate-200 rounded-[4rem] p-16 text-center max-w-md shadow-2xl">
             <div class="w-20 h-20 mx-auto bg-green-50 rounded-full flex items-center justify-center mb-8 border border-green-100 shadow-inner">
                 <i class="fa-solid fa-check text-5xl text-green-500"></i>
@@ -393,58 +429,49 @@
                 let id = "";
                 if (url.includes('/d/')) id = url.split('/d/')[1].split('/')[0];
                 else if (url.includes('id=')) id = url.split('id=')[1].split('&')[0];
-                if (id) return `https://drive.google.com/thumbnail?id=${id}&sz=w1000`;
+                if (id) return `https://lh3.googleusercontent.com/d/${id}`;
             }
             return url;
         }
 
-        // --- GÜVENLİ VE ZORUNLU PNG DÖNÜŞTÜRÜCÜSÜ ---
-        // Bu yapı, indirilen her resmi PDF'in kabul etmesi zorunlu olan tertemiz bir PNG verisine dönüştürür.
         async function getBase64Safe(url) {
             if (!url) return null;
             const formatted = formatDriveUrl(url);
 
-            const proxies = [
-                `https://api.allorigins.win/raw?url=${encodeURIComponent(formatted)}`,
-                `https://corsproxy.io/?${encodeURIComponent(formatted)}`,
-                `https://images.weserv.nl/?url=${encodeURIComponent(formatted)}&output=png`
-            ];
-
-            for (let proxyUrl of proxies) {
+            try {
+                const proxyUrl = `https://images.weserv.nl/?url=${encodeURIComponent(formatted)}&output=png`;
+                const response = await fetch(proxyUrl);
+                if (!response.ok) throw new Error("weserv error");
+                
+                const blob = await response.blob();
+                return await new Promise((resolve) => {
+                    const reader = new FileReader();
+                    reader.onloadend = () => {
+                        const res = reader.result;
+                        if (res && res.startsWith('data:image/')) resolve(res);
+                        else resolve(null);
+                    };
+                    reader.readAsDataURL(blob);
+                });
+            } catch (e) {
                 try {
-                    const response = await fetch(proxyUrl);
-                    if (!response.ok) continue;
-                    
+                    const fallbackUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(formatted)}`;
+                    const response = await fetch(fallbackUrl);
+                    if (!response.ok) return null;
                     const blob = await response.blob();
-                    const dataUrl = await new Promise((resolve) => {
+                    return await new Promise((resolve) => {
                         const reader = new FileReader();
-                        reader.onloadend = () => resolve(reader.result);
+                        reader.onloadend = () => {
+                            const res = reader.result;
+                            if (res && res.startsWith('data:image/')) resolve(res);
+                            else resolve(null);
+                        };
                         reader.readAsDataURL(blob);
                     });
-
-                    // Görseli Canvas'a çizdirerek PNG formatına "zorla" dönüştür
-                    const pngSafeBase64 = await new Promise((resolve) => {
-                        const img = new Image();
-                        img.onload = () => {
-                            const canvas = document.createElement('canvas');
-                            canvas.width = img.width;
-                            canvas.height = img.height;
-                            const ctx = canvas.getContext('2d');
-                            ctx.drawImage(img, 0, 0);
-                            const finalDataUrl = canvas.toDataURL('image/png');
-                            resolve(finalDataUrl.length > 512 ? finalDataUrl : null);
-                        };
-                        img.onerror = () => resolve(null);
-                        img.src = dataUrl;
-                    });
-
-                    if (pngSafeBase64) return pngSafeBase64;
-
-                } catch (e) {
-                    console.warn("Proxy başarısız: ", proxyUrl);
+                } catch (err) {
+                    return null;
                 }
             }
-            return null; // Tüm denemeler başarısız olursa
         }
 
         function generateUniqueId(str) {
@@ -498,7 +525,6 @@
             const container = document.getElementById('criteriaContainer');
             container.innerHTML = '';
             criteriaData.forEach(section => {
-                // UI Başlık alanına Alt Toplam Puan Eklendi
                 let html = `<div class="bg-white border border-slate-200 rounded-[2rem] p-8 shadow-lg shadow-slate-100">
                     <div class="flex items-center gap-3 mb-6 border-b border-slate-100 pb-4">
                         <div class="w-10 h-10 rounded-xl bg-volley-primary/10 flex items-center justify-center text-volley-primary shadow-sm"><i class="${section.icon} text-md"></i></div>
@@ -580,14 +606,107 @@
                 });
                 grandTotal += catTotal;
                 
-                // Kategori toplamını UI'da göster
                 const catScoreEl = document.getElementById(`cat-score-${section.id}`);
                 if(catScoreEl) catScoreEl.innerText = catTotal + ' Puan';
             });
             
-            // Genel toplamı UI'da göster
             document.getElementById('totalScoreDisplay').innerText = grandTotal;
             return grandTotal;
+        }
+
+        function generateSmartComment() {
+            const form = document.getElementById('evaluationForm');
+            const data = new FormData(form);
+            const playerName = data.get('Ad_Soyad') || 'Sporcumuz';
+
+            const getCatAvg = (secId) => {
+                let sum = 0, count = 0;
+                const sec = criteriaData.find(x => x.id === secId);
+                if(sec) {
+                    sec.items.forEach(i => {
+                        let val = parseInt(data.get(i.id));
+                        if(val) { sum += val; count++; }
+                    });
+                }
+                return count === 0 ? 0 : sum / count;
+            };
+
+            const taktik = getCatAvg('taktik');
+            const pro = getCatAvg('pro');
+            const teknik = getCatAvg('teknik');
+            const atletik = getCatAvg('atletik');
+            const liderlik = getCatAvg('liderlik');
+            const formAvg = getCatAvg('form');
+
+            if (taktik === 0 && teknik === 0 && atletik === 0) {
+                const btn = document.getElementById('smartCommentBtn');
+                const originalText = btn.innerHTML;
+                btn.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Önce Puan Verin`;
+                btn.classList.replace('text-indigo-600', 'text-rose-600');
+                btn.classList.replace('bg-indigo-50', 'bg-rose-50');
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.replace('text-rose-600', 'text-indigo-600');
+                    btn.classList.replace('bg-rose-50', 'bg-indigo-50');
+                }, 2000);
+                return;
+            }
+
+            let taktikTxt = taktik >= 4.4 ? "Oyun zekası ve saha görüşü çok yüksek. Maç içindeki pozisyon bilgisi ve kriz anlarındaki kararlarıyla takımın taktiksel liderlerinden biri konumunda." 
+                          : (taktik >= 3.5 ? "Saha içi yerleşimi ve taktiksel rotasyonlara uyumu başarılı. Belirli hücum organizasyonlarında daha hızlı karar alması oyununu bir üst seviyeye taşıyacaktır." 
+                          : (taktik >= 2.5 ? "Sistem içindeki temel görevlerini yerine getiriyor ancak maç stresi altında saha içi farkındalığını kaybetmemeli. Taktik idmanlarına ağırlık vermeli." 
+                          : "Maç okuma ve doğru pozisyon alma konularında temel eğitimlere ihtiyacı var. Saha içi reaksiyon süresini hızlandırmalı."));
+            document.getElementById('yorum_taktik').value = taktikTxt;
+
+            let proTxt = pro >= 4.4 ? "Antrenman disiplini, beslenme düzeni ve geri bildirimlere açıklığı ile tam bir profesyonel. Diğer sporculara örnek teşkil eden bir çalışma ahlakı var." 
+                       : (pro >= 3.5 ? "Saha dışı alışkanlıkları ve takım kurallarına uyumu gayet olumlu. Verilen antrenör geri bildirimlerini maça yansıtma konusunda daha cesur olmalı." 
+                       : (pro >= 2.5 ? "Antrenmanlara katılım gösteriyor ancak ekstra çalışmalar ve dinlenme süreçleri gibi profesyonel alışkanlıklarında istikrar yakalaması gerekiyor." 
+                       : "Gelişimi için öncelikle profesyonel sporcu bilincini (uyku, beslenme, ekipman) kazanması ve geri bildirimleri dikkate alması şart."));
+            document.getElementById('yorum_pro').value = proTxt;
+
+            let teknikTxt = teknik >= 4.4 ? "Manşet, pas ve hücum gibi voleybolun temel teknik unsurlarında kusursuz bir mekaniğe sahip. Baskı altında bile tekniğinden ödün vermiyor." 
+                          : (teknik >= 3.5 ? "Temel voleybol altyapısı oldukça sağlam ve güven veriyor. Sadece zorlu pozisyonlardaki top kontrolünü artırmak için teknik tekrarları artırılmalı." 
+                          : (teknik >= 2.5 ? "Teknik kapasitesinde belirgin dalgalanmalar var. Bazı maçlarda çok iyi işler çıkarırken, temel teknik mekaniği henüz tam refleks haline gelmemiş." 
+                          : "Özellikle servis karşılama ve temel vuruş mekaniklerinin en baştan oturtulması için yoğun bir bireysel teknik çalışma programına ihtiyacı var."));
+            document.getElementById('yorum_teknik').value = teknikTxt;
+
+            let atletikTxt = atletik >= 4.4 ? "Saha içindeki çabukluğu, patlayıcı kuvveti ve sıçrama yeteneği ile fiziksel olarak elit bir seviyede. Kondisyonu maç sonuna kadar üst düzeyde kalıyor." 
+                           : (atletik >= 3.5 ? "Genel atletik yapısı ve fiziksel dayanıklılığı voleybol için oldukça yeterli. Kuvvet antrenmanlarıyla desteklendiğinde çok daha dominant olacaktır." 
+                           : (atletik >= 2.5 ? "Fiziksel gelişim aşamasında. Maç içindeki uzun rallilerde dayanıklılık sorunu yaşayabiliyor. Patlayıcı güç antrenmanlarına ağırlık vermeli." 
+                           : "Şu anki fiziksel kapasitesi ve reaksiyon hızı beklenen seviyenin altında. Mutlaka ekstra atletik ve kardiyo idmanları ile desteklenmeli."));
+            document.getElementById('yorum_atletik').value = atletikTxt;
+
+            let liderlikTxt = liderlik >= 4.4 ? "Kusursuz bir takım oyuncusu. Sahadaki enerjisi, arkadaşlarına desteği ve iletişim becerisiyle takımı her an ateşleyen doğal bir lider." 
+                            : (liderlik >= 3.5 ? "Takım içi uyumu yüksek, arkadaşlarıyla yardımlaşmayı seviyor. Kriz anlarında daha fazla inisiyatif alıp sesini duyurması takım için faydalı olacaktır." 
+                            : (liderlik >= 2.5 ? "Genellikle kendi oyununa odaklanıyor. Takım ruhunun bir parçası olmak için saha içinde daha fazla iletişim kurmalı ve hata yapan arkadaşlarına destek olmalı." 
+                            : "Saha içi iletişimi ve motivasyonu düşük. Voleybolun bir takım oyunu olduğu bilinci aşılanmalı ve maç içi vücut dili düzeltilmeli."));
+            document.getElementById('yorum_liderlik').value = liderlikTxt;
+
+            let formTxt = formAvg >= 4.4 ? "Ayak çabukluğu, platform stabilitesi ve vücut koordinasyonu mükemmel. Form grafiği sezon boyunca sürekli bir yükseliş trendinde." 
+                        : (formAvg >= 3.5 ? "Vuruş anındaki mekanikleri ve form durumu gayet istikrarlı. Küçük detaylardaki (adımlama hataları vb.) düzenlemelerle oyununu zirveye taşıyabilir." 
+                        : (formAvg >= 2.5 ? "Platform kurulumu ve ayak hareketlerinde zaman zaman gecikmeler yaşanıyor. Maç temposunda formunu koruyabilmesi için teknik tekrarlara odaklanmalı." 
+                        : "Temel tekniklerin vücut koordinasyonuyla birleştiği noktalarda sıkıntılar yaşıyor. Topa giriş adımlamaları ve vuruş mekaniği baştan çalışılmalı."));
+            document.getElementById('yorum_form').value = formTxt;
+
+            const total = calculateTotalScore();
+            let summaryTxt = `${playerName}, toplamda ${total} puan alarak `;
+            if (total >= 115) summaryTxt += `sezonu üstün bir performansla tamamlamıştır. Disiplini, oyun zekası ve teknik kapasitesiyle takımın örnek profilidir. Gelecek dönemde liderlik sorumlulukları artırılabilir.`;
+            else if (total >= 90) summaryTxt += `sezonu başarılı ve istikrarlı bir şekilde sürdürmüştür. Teknik ve taktik altyapısı sahaya olumlu yansımakta olup, ince detayların geliştirilmesi hedeflenmektedir.`;
+            else if (total >= 65) summaryTxt += `orta seviye bir gelişim süreci göstermektedir. Potansiyelini maç temposuna tam olarak yansıtabilmesi için daha fazla tekrar ve fiziksel idmana ihtiyacı vardır.`;
+            else summaryTxt += `henüz gelişime açık bir aşamadadır. Temel voleybol tekniklerinin ve saha içi koordinasyonun oturması için bireysel çalışmalara ağırlık verilmelidir.`;
+            
+            document.getElementById('coachNote').value = summaryTxt;
+
+            const ids = ['yorum_taktik', 'yorum_pro', 'yorum_teknik', 'yorum_atletik', 'yorum_liderlik', 'yorum_form', 'coachNote'];
+            ids.forEach(id => {
+                const el = document.getElementById(id);
+                if(el) {
+                    el.classList.add('ring-2', 'ring-indigo-400', 'bg-indigo-50/30');
+                    setTimeout(() => {
+                        el.classList.remove('ring-2', 'ring-indigo-400', 'bg-indigo-50/30');
+                    }, 1000);
+                }
+            });
         }
 
         function showSubs() {
@@ -634,6 +753,10 @@
         function resetToHome() {
             activeClubId = null;
             activeClubLogoBase64 = null;
+            document.getElementById('evaluationForm').reset();
+            document.getElementById('totalScoreDisplay').innerText = "0";
+            document.querySelectorAll('.cat-score').forEach(el => el.innerText = "0 Puan");
+            
             document.getElementById('evaluationForm').classList.add('form-locked');
             document.getElementById('formLockOverlay').classList.remove('hidden');
             document.getElementById('subTeamsSection').classList.add('hidden');
@@ -646,9 +769,31 @@
 
         function buildPdfTable(items, fd, color) {
             return items.map(item => [
-                { text: item.name.toUpperCase(), fontSize: 7, color: '#475569', bold: true, margin: [0, 3.5, 0, 3.5] },
-                { text: (fd.get(item.id) || '-'), alignment: 'center', fontSize: 9, bold: true, color: '#ffffff', fillColor: color, margin: [0, 3.5, 0, 3.5] }
+                { text: item.name.toUpperCase(), fontSize: 7, color: '#475569', bold: true, margin: [0, 2, 0, 2] },
+                { text: (fd.get(item.id) || '-'), alignment: 'center', fontSize: 9, bold: true, color: '#ffffff', fillColor: color, margin: [0, 2, 0, 2] }
             ]);
+        }
+
+        function getCommentBox(title, comment, color) {
+            return {
+                table: {
+                    widths: ['100%'],
+                    body: [
+                        [
+                            { 
+                                stack: [
+                                    { text: title, fontSize: 8, bold: true, color: color },
+                                    { text: comment, fontSize: 7.5, color: '#334155', margin: [0, 2, 0, 0], lineHeight: 1.15 }
+                                ], 
+                                fillColor: '#f8fafc', 
+                                margin: [4, 4, 4, 4] 
+                            }
+                        ]
+                    ]
+                },
+                layout: 'noBorders',
+                margin: [0, 0, 0, 6]
+            };
         }
 
         function getDocDefinition(fd) {
@@ -656,7 +801,6 @@
             const clubDisplay = club ? club.name.toUpperCase() : 'VOLEYBOL KULÜBÜ';
             const totalScore = calculateTotalScore();
 
-            // Alt Kategori Puanlarını Topla
             const getCatScore = (secId) => {
                 let s = 0;
                 const sec = criteriaData.find(c => c.id === secId);
@@ -664,7 +808,7 @@
                 return s;
             };
 
-            const isValidLogo = activeClubLogoBase64 && activeClubLogoBase64.startsWith('data:image/png');
+            const isValidLogo = activeClubLogoBase64 && activeClubLogoBase64.startsWith('data:image/');
 
             let header = [];
             if (isValidLogo) {
@@ -679,24 +823,24 @@
                             { text: new Date().toLocaleDateString('tr-TR'), fontSize: 8, alignment: 'right', color: '#94a3b8' },
                             { text: `TOPLAM PUAN: ${totalScore}`, fontSize: 14, bold: true, color: '#0f172a', alignment: 'right', margin: [0,5,0,0] }
                         ] }
-                    ], margin: [0, 0, 0, 20]
+                    ], margin: [0, 0, 0, 10]
                 }];
             } else {
                 header = [
                     { text: clubDisplay, fontSize: 22, bold: true, color: '#0f172a', alignment: 'center' },
                     { text: `GELİŞİM VE PERFORMANS KARNESİ`, fontSize: 11, bold: true, color: '#f97316', alignment: 'center' },
-                    { text: `TOPLAM PERFORMANS PUANI: ${totalScore}`, fontSize: 13, bold: true, color: '#1e293b', alignment: 'center', margin: [0, 8, 0, 25] }
+                    { text: `TOPLAM PERFORMANS PUANI: ${totalScore}`, fontSize: 13, bold: true, color: '#1e293b', alignment: 'center', margin: [0, 8, 0, 10] }
                 ];
             }
 
             return {
                 pageSize: 'A4',
-                pageMargins: [40, 40, 40, 60],
+                pageMargins: [30, 25, 30, 45],
                 footer: () => ({
                     columns: [
-                        { text: 'BAŞANTRENÖR ONAYI', alignment: 'center', fontSize: 8, bold: true, margin: [0, 20, 0, 0] },
-                        { text: 'KULÜP YÖNETİMİ ONAYI', alignment: 'center', fontSize: 8, bold: true, margin: [0, 20, 0, 0] }
-                    ], margin: [40, 0, 40, 0]
+                        { text: 'BAŞANTRENÖR ONAYI', alignment: 'center', fontSize: 8, bold: true },
+                        { text: 'KULÜP YÖNETİMİ ONAYI', alignment: 'center', fontSize: 8, bold: true }
+                    ], margin: [30, 10, 30, 0]
                 }),
                 content: [
                     ...header,
@@ -708,31 +852,55 @@
                                 [{ text: 'POZİSYON:', fontSize: 8, bold: true, color: '#94a3b8' }, { text: (fd.get('Pozisyon') || '-').toUpperCase(), bold: true, fontSize: 9 }, { text: 'FORMA NO:', fontSize: 8, bold: true, color: '#94a3b8' }, { text: (fd.get('Forma_No') || '-'), bold: true, fontSize: 9 }]
                             ]
                         },
-                        layout: { hLineColor: () => '#f1f5f9', vLineWidth: () => 0, hLineWidth: (i) => (i === 0 || i === 2) ? 0 : 1, paddingLeft: () => 0 }, margin: [0, 0, 0, 20]
+                        layout: { hLineColor: () => '#f1f5f9', vLineWidth: () => 0, hLineWidth: (i) => (i === 0 || i === 2) ? 0 : 1, paddingLeft: () => 0 }, margin: [0, 0, 0, 10]
                     },
                     {
                         columns: [
                             { width: '48%', stack: [
-                                { text: `OYUN ZEKASI & TAKTIK (${getCatScore('taktik')} Puan)`, fontSize: 8, bold: true, color: '#3b82f6', margin:[0,0,0,4] },
-                                { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[0].items, fd, '#3b82f6') }, layout: 'headerLineOnly', margin:[0,0,0,10] },
-                                { text: `PROFESYONEL ALIŞKANLIKLAR (${getCatScore('pro')} Puan)`, fontSize: 8, bold: true, color: '#f59e0b', margin:[0,0,0,4] },
-                                { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[1].items, fd, '#f59e0b') }, layout: 'headerLineOnly', margin:[0,0,0,10] },
-                                { text: `TEMEL TEKNIK BECERILER (${getCatScore('teknik')} Puan)`, fontSize: 8, bold: true, color: '#f97316', margin:[0,0,0,4] },
+                                { text: `OYUN ZEKASI & TAKTIK (${getCatScore('taktik')} Puan)`, fontSize: 8, bold: true, color: '#3b82f6', margin:[0,0,0,2] },
+                                { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[0].items, fd, '#3b82f6') }, layout: 'headerLineOnly', margin:[0,0,0,6] },
+                                { text: `PROFESYONEL ALIŞKANLIKLAR (${getCatScore('pro')} Puan)`, fontSize: 8, bold: true, color: '#f59e0b', margin:[0,0,0,2] },
+                                { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[1].items, fd, '#f59e0b') }, layout: 'headerLineOnly', margin:[0,0,0,6] },
+                                { text: `TEMEL TEKNIK BECERILER (${getCatScore('teknik')} Puan)`, fontSize: 8, bold: true, color: '#f97316', margin:[0,0,0,2] },
                                 { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[2].items, fd, '#f97316') }, layout: 'headerLineOnly' }
                             ] },
                             { width: '4%', text: '' },
                             { width: '48%', stack: [
-                                { text: `FIZIKSEL & ATLETIK YAPI (${getCatScore('atletik')} Puan)`, fontSize: 8, bold: true, color: '#10b981', margin:[0,0,0,4] },
-                                { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[3].items, fd, '#10b981') }, layout: 'headerLineOnly', margin:[0,0,0,10] },
-                                { text: `TAKIM RUHU & LIDERLIK (${getCatScore('liderlik')} Puan)`, fontSize: 8, bold: true, color: '#8b5cf6', margin:[0,0,0,4] },
-                                { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[4].items, fd, '#8b5cf6') }, layout: 'headerLineOnly', margin:[0,0,0,10] },
-                                { text: `TEKNIK DETAY & FORM (${getCatScore('form')} Puan)`, fontSize: 8, bold: true, color: '#ef4444', margin:[0,0,0,4] },
+                                { text: `FIZIKSEL & ATLETIK YAPI (${getCatScore('atletik')} Puan)`, fontSize: 8, bold: true, color: '#10b981', margin:[0,0,0,2] },
+                                { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[3].items, fd, '#10b981') }, layout: 'headerLineOnly', margin:[0,0,0,6] },
+                                { text: `TAKIM RUHU & LIDERLIK (${getCatScore('liderlik')} Puan)`, fontSize: 8, bold: true, color: '#8b5cf6', margin:[0,0,0,2] },
+                                { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[4].items, fd, '#8b5cf6') }, layout: 'headerLineOnly', margin:[0,0,0,6] },
+                                { text: `TEKNIK DETAY & FORM (${getCatScore('form')} Puan)`, fontSize: 8, bold: true, color: '#ef4444', margin:[0,0,0,2] },
                                 { table: { widths: ['*', 20], body: buildPdfTable(criteriaData[5].items, fd, '#ef4444') }, layout: 'headerLineOnly' }
                             ] }
-                        ]
+                        ],
+                        margin: [0, 0, 0, 10]
                     },
-                    { text: 'ANTRENÖR DEĞERLENDİRME NOTU', fontSize: 9, bold: true, color: '#1e293b', margin: [0, 20, 0, 5] },
-                    { table: { widths:['100%'], body:[[{ text: (fd.get('Gorus') || '-'), fontSize: 8, fillColor: '#f8fafc', padding: [12,12], color: '#334155', lineHeight: 1.3 }]] }, layout: 'noBorders' }
+                    { text: 'DETAYLI PERFORMANS ANALİZİ', fontSize: 9, bold: true, color: '#1e293b', margin: [0, 0, 0, 4] },
+                    {
+                        columns: [
+                            {
+                                width: '48%',
+                                stack: [
+                                    getCommentBox('OYUN ZEKASI & TAKTİK', fd.get('yorum_taktik') || '-', '#3b82f6'),
+                                    getCommentBox('TEMEL TEKNİK BECERİLER', fd.get('yorum_teknik') || '-', '#f97316'),
+                                    getCommentBox('TAKIM RUHU & LİDERLİK', fd.get('yorum_liderlik') || '-', '#8b5cf6')
+                                ]
+                            },
+                            { width: '4%', text: '' },
+                            {
+                                width: '48%',
+                                stack: [
+                                    getCommentBox('PROFESYONEL ALIŞKANLIKLAR', fd.get('yorum_pro') || '-', '#f59e0b'),
+                                    getCommentBox('FİZİKSEL & ATLETİK YAPI', fd.get('yorum_atletik') || '-', '#10b981'),
+                                    getCommentBox('TEKNİK DETAY & FORM', fd.get('yorum_form') || '-', '#ef4444')
+                                ]
+                            }
+                        ],
+                        margin: [0, 0, 0, 10]
+                    },
+                    { text: 'GENEL DEĞERLENDİRME (ÖZET)', fontSize: 9, bold: true, color: '#1e293b', margin: [0, 0, 0, 3] },
+                    { table: { widths:['100%'], body:[[{ text: (fd.get('Gorus') || '-'), fontSize: 8, fillColor: '#f8fafc', margin: [6,6], color: '#334155', lineHeight: 1.2 }]] }, layout: 'noBorders' }
                 ],
                 defaultStyle: { font: 'Roboto' }
             };
@@ -745,11 +913,6 @@
             currentPdf = pdfMake.createPdf(getDocDefinition(fd));
             currentPdf.getDataUrl(url => { document.getElementById('pdfFrame').src = url; });
         });
-
-        function generateBlankPdf() {
-            const emptyFd = new FormData();
-            pdfMake.createPdf(getDocDefinition(emptyFd)).download(`${activeClubId ? clubRegistry[activeClubId].name : 'Voleybol'}_Taslak.pdf`);
-        }
 
         let currentPdf = null;
         function pdfIndir() {
